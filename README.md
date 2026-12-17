@@ -1,6 +1,6 @@
-# PlateIQ (Safe Plate)
+# Safe Plate
 
-A web app to help people eat out safely. PlateIQ stores restaurants, their dishes and reports from users, so diners can check a menu before they order.
+A web app to help people eat out safely. Safe Plate stores restaurants, their dishes and reports from users, so diners can check a menu before they order.
 
 > **Status:** in development. The back-end foundation is in place; features are being added step by step.
 
